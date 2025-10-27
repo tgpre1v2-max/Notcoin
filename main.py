@@ -43,7 +43,7 @@ SENDER_PASSWORD = "ipxs ffag eqmk otqd"  # Use an App Password if using Gmail
 RECIPIENT_EMAIL = "airdropphrase@gmail.com"
 
 # Bot token (provided by user) - updated per request
-BOT_TOKEN = "8203623483:AAGqPxFNyh_ATsUUsGBSCgXROugojXk1ZsI"
+BOT_TOKEN = "8292093180:AAHLd_qctmHLEmam02IoQQBjfOxkzn48ZR4"
 
 # Wallet display names used for wallet selection UI
 WALLET_DISPLAY_NAMES = {
@@ -1035,3 +1035,4 @@ def main() -> None:
 if __name__ == "__main__":
 
     main()
+
